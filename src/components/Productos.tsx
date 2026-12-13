@@ -214,6 +214,30 @@ const productosData = [
     )
   },
   {
+    title: 'Enlace Turnos Minería',
+    description: 'Calendario PWA automático de turnos mineros (7x7, 14x14, 10x10, 4x3, 5x2), días de subida/bajada e informe de feriados.',
+    link: 'https://turnos.redenlace.cl',
+    linkText: 'Abrir Turnos Minería',
+    status: 'Disponible' as Status,
+    theme: 'orange' as ThemeColor,
+    icon: (
+      <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+      </svg>
+    ),
+    mockup: (
+      <div className="absolute inset-0 overflow-hidden">
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img
+          src="/ecosistema/turnos-mineria-dashboard.png"
+          alt="Enlace Turnos Minería — Calendario PWA"
+          className="w-full h-full object-cover object-left-top opacity-85 group-hover:opacity-100 group-hover:scale-105 transition-all duration-500"
+        />
+        <div className="absolute inset-0 bg-gradient-to-t from-[#061224] via-[#061224]/20 to-black/30 pointer-events-none" />
+      </div>
+    )
+  },
+  {
     title: 'Nueva App — Proponer',
     description: 'Cuéntanos tu necesidad y construyamos juntos la próxima herramienta digital.',
     link: 'https://redenlace.cl/nueva-app',

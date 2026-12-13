@@ -749,6 +749,25 @@ export default function RedSocialPage() {
               </p>
             </Link>
 
+            {/* App 6: Turnos Minería */}
+            <a
+              href="https://turnos.redenlace.cl"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="p-6 rounded-2xl bg-[#0d2550] border border-blue-900/60 relative group hover:border-amber-400 hover:-translate-y-1 transition-all block no-underline text-inherit"
+            >
+              <span className="inline-block text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-amber-500/15 text-amber-400 border border-amber-500/30 mb-4">
+                ✓ Disponible
+              </span>
+              <div className="text-3xl mb-3">⛏️</div>
+              <h3 className="text-lg font-bold font-display text-white mb-2 group-hover:text-amber-400 transition-colors">
+                ENLACE Turnos Minería
+              </h3>
+              <p className="text-sm text-slate-300 leading-relaxed">
+                Calendario PWA automático de turnos mineros (7x7, 14x14, 10x10), días de subida/bajada e informe de feriados.
+              </p>
+            </a>
+
             {/* App 6: Gestión */}
             <div className="p-6 rounded-2xl bg-[#0d2550]/60 border border-blue-900/40 relative opacity-80">
               <span className="inline-block text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-blue-500/15 text-blue-400 border border-blue-500/30 mb-4">
