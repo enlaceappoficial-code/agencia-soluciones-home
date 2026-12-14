@@ -66,7 +66,7 @@ const ECOSYSTEM_TOOLS: ToolItem[] = [
     name: 'Enlace Turnos Minería',
     short: 'Turnos Minería',
     description: 'Calendario automático 7x7, 14x14, 10x10, días de subida/bajada e informe de feriados',
-    logo: '/ecosistema/logo-turnos-mineria.svg',
+    logo: '/ecosistema/logo-turnos-mineria.png',
     status: 'live',
     href: 'https://turnos.redenlace.cl',
     external: true,
